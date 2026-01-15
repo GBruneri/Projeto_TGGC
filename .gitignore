@@ -1,0 +1,18 @@
+# ambientei
+.venv/
+__pycache__/
+*.pyc
+
+# segredos / credenciais
+.env
+.env.*
+*.pem
+*.key
+token.json
+credentials.json
+client_secret*.json
+
+# caches e logs
+*.log
+.pytest_cache/
+.ruff_cache/
